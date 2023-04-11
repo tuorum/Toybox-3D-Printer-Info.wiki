@@ -10,7 +10,7 @@ and monitor the site for print jobs.
 
 The SD card on the module is used as a straight g-code cache, and are not written as a filesystem but as
 a raw device.  The card may show partitions, but the actual contents are not in a partition but offset to 
-0x1000 into the device.  The module that came with my units have a 128MB SD card, which should
+0xc800 into the device.  The module that came with my units have a 128MB SD card, which should
 be more than enough for most print requests.
 
 During startup, the wifi module attempts to connect to Toybox and negotiate a WebSocket connection.  This
@@ -18,8 +18,10 @@ connection is then monitored continuously and refreshed to receive print job not
 servers.  This communication also relays print progress from the printer back to the Toybox servers to
 update the Toybox website for the job status.
 
-The power switch is more of a job cancel button, as it will cancel any running jobs and the wifi module
-will notify the Toybox website of the cancelation.
+The power button is more of a job cancel button, as it will cancel any running jobs and the wifi module
+will notify the Toybox website of the cancelation.  The power button is also ringed by LEDs which blink
+during boot up to indicate wifi connection being established (or access point being setup) and the 
+connection back to the Toybox servers being setup.
 
 Both the WiFi module and the printer can be flashed from the Toybox servers.  There is a request to check
 for a firmware update when the module is powered on.  It is unknown what this update contains, as the several
@@ -28,3 +30,4 @@ times the traffic was monitored it was pointing to a URL which did not exist.
 An extensive packet capture was made of the traffic and some of the WebSocket work is being documented.  I
 have some concerns in what is being pulled and how it appears to operate so I will not be releasing that 
 information at this time.
+
