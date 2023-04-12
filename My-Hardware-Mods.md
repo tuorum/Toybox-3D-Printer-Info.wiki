@@ -14,3 +14,25 @@ The hotend nozzle is V6 M6 threaded.  MK8 with M6 thread will fit but might stic
 
 I ended up replacing the hotend, heatbreak, heater, and thermistor (100k).
 
+Here is some parts info I bought:
+
+Heatbreak:
+BIQU 6mm stainless steel heat break (labeled as for H2 Extruder hotend, BIQU BX), M6 thread.
+https://www.amazon.com/dp/B09B392X45?psc=1&ref=ppx_yo2ov_dt_b_product_details
+
+hotend:
+20mm x 16mm x 12mm heater block, M6 V6, M3 screws for heater and thermistor.
+https://www.amazon.com/dp/B07QB719T4?ref=ppx_yo2ov_dt_b_product_details&th=1
+
+heater & thermistor:
+24V 40W 6mm diameter 20mm long heater and 100K-Ohm +-1% thermistor
+https://www.amazon.com/dp/B07RJX7C52?psc=1&ref=ppx_yo2ov_dt_b_product_details
+
+
+PTFE tubing:
+6mm outer diameter, 3mm inner diameter  (I really think it should be 2mm inner,
+but I got what I could find.)
+https://www.amazon.com/dp/B0915MH9JL?ref=ppx_yo2ov_dt_b_product_details&th=1
+I'm still not completely sold on the ptfe tube as I think the inner diameter is still too big and am having some feeding issues.  But I'm not entirely certain of that.  Still have some debugging to do.   But it does work.  I also ended up with this for Wifi support since it's a Robin Nano:
+https://www.amazon.com/dp/B0B8SDH4ZK?psc=1&ref=ppx_yo2ov_dt_b_product_details
+
